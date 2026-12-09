@@ -57,17 +57,35 @@ h2{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-
 .btn.light{border-color:#d9b8ae;color:#faf5f0;min-height:48px;padding:0 32px;align-self:flex-start}
 .hrow{display:flex;justify-content:space-between;gap:16px;font-size:16px;padding-bottom:12px;border-bottom:1px solid #7d3440;color:#ecdcd4}
 .hours{display:flex;flex-direction:column;gap:20px}
-footer{padding:40px 24px;text-align:center;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#7a6266}
+
+.gift{padding:96px 24px;border-top:1px solid #e3d3ca;text-align:center;background:#f4ebe4}.gift p{max-width:520px;margin:20px auto 32px;line-height:1.7;color:#3a2a2c}
+.pop{position:fixed;inset:0;background:rgba(40,16,20,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:99}
+.pop.on{display:flex}
+.pop .box{position:relative;background:#faf5f0;max-width:440px;width:100%;padding:56px 40px 44px;text-align:center;border:1px solid #5e1a25;outline:8px solid #faf5f0;outline-offset:-14px}
+.pop .box:before{content:"";position:absolute;inset:7px;border:1px solid #d9b8ae;pointer-events:none}
+.pop .x{position:absolute;top:14px;right:18px;background:none;border:0;font-size:28px;line-height:1;color:#5e1a25;cursor:pointer;z-index:1}
+.pop .k{font-size:11px;letter-spacing:5px;text-transform:uppercase;color:#8a6a62}
+.pop h3{margin:14px 0 12px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-style:italic;font-size:42px;color:#5e1a25}
+.pop p{margin:0 auto 28px;line-height:1.7;color:#3a2a2c}
+footer{border-top:1px solid #e3d3ca;padding:72px 24px 32px;background:#faf5f0;color:#3a2a2c}
+footer .in{max-width:1040px;margin:0 auto;display:flex;flex-wrap:wrap;gap:48px 72px;justify-content:space-between}
+footer .f{flex:1 1 220px;display:flex;flex-direction:column;gap:12px;line-height:1.6}
+footer .fn{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;color:#5e1a25;letter-spacing:2px}
+footer h4{margin:0 0 6px;font-size:12px;letter-spacing:4px;text-transform:uppercase;color:#5e1a25;font-weight:500}
+footer a{color:#3a2a2c;text-decoration:none}footer a:hover{color:#5e1a25}
+footer .copy{max-width:1040px;margin:56px auto 0;padding-top:24px;border-top:1px solid #e3d3ca;font-size:13px;color:#7a6266;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 @media(max-width:560px){.row{font-size:20px}.row .price{font-size:19px}.row.big{font-size:21px}.addr{font-size:26px}h2{font-size:38px}}
 </style>
 </head>
-<body>
+<body id="top">
 <header>
 <div class="brand"><div class="name">DIVINE</div><div class="sub">Nails &amp; Lashes</div></div>
 <nav>
 <a href="#services">Services</a>
+<a href="#gift">Gift vouchers</a>
 <a href="#visit">Visit</a>
 <a class="accent" href="https://wa.me/61432043598" target="_blank" rel="noopener">Book now</a>
+<a href="tel:0738921200">Call us</a>
 </nav>
 </header>
 
@@ -81,6 +99,7 @@ footer{padding:40px 24px;text-align:center;font-size:12px;letter-spacing:3px;tex
 <div class="btns">
 <a class="btn fill" href="https://wa.me/61432043598" target="_blank" rel="noopener">Book on WhatsApp</a>
 <a class="btn line" href="https://www.instagram.com/divinenailss68" target="_blank" rel="noopener">Book on Instagram</a>
+<a class="btn line" href="tel:0738921200">Call us</a>
 </div>
 </div>
 </section>
@@ -123,6 +142,14 @@ footer{padding:40px 24px;text-align:center;font-size:12px;letter-spacing:3px;tex
 </div>
 </section>
 
+<section class="gift" id="gift">
+<h2>Gift vouchers</h2>
+<p>Give the gift of a little pampering. Choose any amount from $30 to $500 and we will email it straight to your lucky someone.</p>
+<div class="btns">
+<a class="btn fill" href="https://app.squareup.com/gift/MLXC0G04VRQDS/order" target="_blank" rel="noopener">Buy a gift voucher</a>
+</div>
+</section>
+
 <section class="visit" id="visit">
 <div class="in">
 <div class="col">
@@ -149,6 +176,29 @@ footer{padding:40px 24px;text-align:center;font-size:12px;letter-spacing:3px;tex
 </section>
 </main>
 
-<footer>Divine Nails &amp; Lashes · Annerley</footer>
+<footer>
+<div class="in">
+<div class="f"><div class="fn">Divine Nails &amp; Lashes</div><div>Nail care and refined salon experiences in Annerley, Brisbane.</div></div>
+<div class="f"><h4>Visit us</h4><div>Unit 3, 500 Ipswich Road<br>Annerley QLD 4103</div><div>Mon–Wed, Fri 9–5:30<br>Thu 9–6:30 · Sat 9–5 · Sun closed</div><a href="tel:0738921200">(07) 3892 1200</a></div>
+<div class="f"><h4>Quick links</h4><a href="#top">Home</a><a href="#services">Services</a><a href="#gift">Gift vouchers</a><a href="#visit">Hours &amp; directions</a><a href="https://wa.me/61432043598" target="_blank" rel="noopener">Contact on WhatsApp</a></div>
+</div>
+<div class="copy"><span>&copy; 2026 Divine Nails &amp; Lashes. All rights reserved.</span><span><a href="https://www.instagram.com/divinenailss68" target="_blank" rel="noopener">Instagram</a> · <a href="https://wa.me/61432043598" target="_blank" rel="noopener">WhatsApp</a></span></div>
+</footer>
+<div class="pop" id="pop" role="dialog" aria-modal="true" aria-label="Gift vouchers">
+<div class="box">
+<button class="x" id="popx" aria-label="Close">&times;</button>
+<div class="k">Christmas</div>
+<h3>Gift vouchers</h3>
+<p>Not sure what to give? A Divine Nails &amp; Lashes gift voucher, in any amount, delivered by email.</p>
+<a class="btn fill" href="https://app.squareup.com/gift/MLXC0G04VRQDS/order" target="_blank" rel="noopener">Buy a gift voucher</a>
+</div>
+</div>
+<script>
+(function(){var p=document.getElementById("pop");function c(){p.classList.remove("on");try{sessionStorage.setItem("giftpop","1")}catch(e){}}
+var seen=false;try{seen=sessionStorage.getItem("giftpop")}catch(e){}
+if(!seen){setTimeout(function(){p.classList.add("on")},2500)}
+document.getElementById("popx").onclick=c;p.onclick=function(e){if(e.target===p)c()};
+document.addEventListener("keydown",function(e){if(e.key==="Escape")c()});})();
+</script>
 </body>
 </html>
