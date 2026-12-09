@@ -76,20 +76,33 @@ footer a{color:#3a2a2c;text-decoration:none}footer a:hover{color:#5e1a25}
 footer .copy{max-width:1040px;margin:56px auto 0;padding-top:24px;border-top:1px solid #e3d3ca;font-size:13px;color:#7a6266;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 @media(max-width:560px){.row{font-size:20px}.row .price{font-size:19px}.row.big{font-size:21px}.addr{font-size:26px}h2{font-size:38px}}
 .policy{padding:104px 24px;border-top:1px solid #e3d3ca}.policy .in{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:56px}.policy h3{margin:0 0 8px;font-size:12px;letter-spacing:4px;text-transform:uppercase;color:#5e1a25;font-weight:500}.pol{display:flex;flex-direction:column;gap:28px}.pol div{border-bottom:1px solid #e3d3ca;padding-bottom:24px}.pol h4{margin:0 0 8px;font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;font-weight:500}.pol p{margin:0;font-size:16px;line-height:1.8;color:#3a2a2c}
+html{scroll-behavior:smooth}section[id]{scroll-margin-top:90px}
+header{padding-bottom:20px}
+nav{position:sticky;top:12px;z-index:30;width:fit-content;max-width:calc(100% - 24px);margin:0 auto;align-items:center;gap:0 28px;padding:0 12px 0 32px;border:1px solid #e3d3ca;border-radius:999px;background:rgba(250,245,240,.94);backdrop-filter:blur(8px);box-shadow:0 6px 24px rgba(94,26,37,.08)}
+nav a{padding:16px 0}nav a.bk{background:#5e1a25;color:#faf5f0;padding:11px 22px;border-radius:999px;margin:6px 0 6px 4px;letter-spacing:3px;font-weight:500}
+@media(max-width:700px){nav{gap:0 18px;padding:0 8px 0 20px;border-radius:28px;justify-content:center}nav a{font-size:11px;letter-spacing:2px}nav a[href='#visit'],nav a[href^='tel']{display:none}}
+details.group{border-bottom:1px solid #e3d3ca;padding-bottom:20px;gap:0}
+details.group summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0}
+details.group summary::-webkit-details-marker{display:none}
+details.group summary h3{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-style:italic;font-weight:400;color:#3a2a2c}
+details.group summary small{display:block;margin-top:4px;font-size:15px;color:#7a6266}
+details.group summary:after{content:"";flex:none;width:10px;height:10px;border-right:1.5px solid #5e1a25;border-bottom:1.5px solid #5e1a25;transform:rotate(45deg);transition:transform .2s;margin-right:6px}
+details.group[open] summary:after{transform:rotate(-135deg)}
+details.group .rows{display:flex;flex-direction:column;gap:20px;padding-top:20px}
 </style>
 </head>
 <body id="top">
 <header>
 <div class="brand"><div class="name">DIVINE</div><div class="sub">Nails &amp; Lashes</div></div>
+</header>
 <nav>
 <a href="#services">Services</a>
 <a href="#gift">Gift vouchers</a>
 <a href="#policy">Policy &amp; FAQ</a>
 <a href="#visit">Visit</a>
-<a class="accent" href="https://wa.me/61432043598" target="_blank" rel="noopener">Book now</a>
 <a href="tel:0738921200">Call us</a>
+<a class="bk" href="https://wa.me/61432043598" target="_blank" rel="noopener">Book now</a>
 </nav>
-</header>
 
 <main>
 <section class="hero">
@@ -109,7 +122,8 @@ footer .copy{max-width:1040px;margin:56px auto 0;padding-top:24px;border-top:1px
 <section class="services" id="services">
 <div class="in">
 <div class="head"><div class="eyebrow">The menu</div><h2>Services</h2></div>
-<div class="group"><h3 class="label">Acrylic</h3>
+<details class="group" open><summary><div><h3>Acrylic</h3><small>Strong, sculpted, made to last.</small></div></summary>
+<div class="rows">
 <div class="row"><span>Full Set Shellac</span><span class="dots"></span><span class="price">$65</span></div>
 <div class="row"><span>Full Set Normal</span><span class="dots"></span><span class="price">$55</span></div>
 <div class="row"><span>Full Set White Tip Pre-made</span><span class="dots"></span><span class="price">$55</span></div>
@@ -117,14 +131,14 @@ footer .copy{max-width:1040px;margin:56px auto 0;padding-top:24px;border-top:1px
 <div class="row"><span>Acrylic Overlay</span><span class="dots"></span><span class="price">$60</span></div>
 <div class="row"><span>Infill Shellac</span><span class="dots"></span><span class="price">$55</span></div>
 <div class="row"><span>Infill Normal</span><span class="dots"></span><span class="price">$45</span></div>
-<div class="row"><span>Full Set Toes</span><span class="dots"></span><span class="price">$70</span></div>
-</div>
-<div class="group"><h3 class="label">BIAB and GelX</h3>
+<div class="row"><span>Full Set Toes</span><span class="dots"></span><span class="price">$70</span></div></div></details>
+<details class="group"><summary><div><h3>BIAB and GelX</h3><small>Light, flexible and natural looking.</small></div></summary>
+<div class="rows">
 <div class="row"><span>Full Set GelX</span><span class="dots"></span><span class="price">$70</span></div>
 <div class="row"><span>Builder Gel Full Set</span><span class="dots"></span><span class="price">$70</span></div>
-<div class="row"><span>Builder Gel Refill</span><span class="dots"></span><span class="price">$60</span></div>
-</div>
-<div class="group"><h3 class="label">Pedicure and Manicure</h3>
+<div class="row"><span>Builder Gel Refill</span><span class="dots"></span><span class="price">$60</span></div></div></details>
+<details class="group"><summary><div><h3>Pedicure and Manicure</h3><small>Hands and feet, beautifully cared for.</small></div></summary>
+<div class="rows">
 <div class="row"><span>Pedicure Normal</span><span class="dots"></span><span class="price">$45</span></div>
 <div class="row"><span>Pedicure Shellac</span><span class="dots"></span><span class="price">$55</span></div>
 <div class="row"><span>Manicure Normal</span><span class="dots"></span><span class="price">$35</span></div>
@@ -133,12 +147,11 @@ footer .copy{max-width:1040px;margin:56px auto 0;padding-top:24px;border-top:1px
 <div class="row"><span>Pedicure + Manicure Normal</span><span class="dots"></span><span class="price">$75</span></div>
 <div class="special"><div class="label"><em>Special</em></div>
 <div class="row big"><span>Deluxe Pedicure (incl. Shellac)</span><span class="dots"></span><span class="price">$75</span></div>
-<div class="tag">Your pedicure, your way. Save $15.</div></div>
-</div>
-<div class="group"><h3 class="label">Polish</h3>
+<div class="tag">Your pedicure, your way. Save $15.</div></div></div></details>
+<details class="group"><summary><div><h3>Polish</h3><small>A quick, fresh finish.</small></div></summary>
+<div class="rows">
 <div class="row"><span>Regular Polish</span><span class="dots"></span><span class="price">$20</span></div>
-<div class="row"><span>Shellac Only</span><span class="dots"></span><span class="price">$35</span></div>
-</div>
+<div class="row"><span>Shellac Only</span><span class="dots"></span><span class="price">$35</span></div></div></details>
 
 <p class="note">All prices are base prices. The final cost may vary with nail length, shape and design, so please ask for an exact quote before we start. Gift vouchers are available for any amount. To book, message us on WhatsApp or Instagram, or call. Lashes: ask us to enquire.</p>
 </div>
@@ -211,7 +224,7 @@ footer .copy{max-width:1040px;margin:56px auto 0;padding-top:24px;border-top:1px
 <div class="in">
 <div class="f"><div class="fn">Divine Nails &amp; Lashes</div><div>Nail care and refined salon experiences in Annerley, Brisbane.</div></div>
 <div class="f"><h4>Visit us</h4><div>Unit 3, 500 Ipswich Road<br>Annerley QLD 4103</div><div>Mon–Wed, Fri 9–5:30<br>Thu 9–6:30 · Sat 9–5 · Sun closed</div><a href="tel:0738921200">(07) 3892 1200</a></div>
-<div class="f"><h4>Quick links</h4><a href="#top">Home</a><a href="#services">Services</a><a href="#gift">Gift vouchers</a><a href="#policy">Policy &amp; FAQ</a><a href="#visit">Hours &amp; directions</a><a href="https://wa.me/61432043598" target="_blank" rel="noopener">Contact on WhatsApp</a></div>
+<div class="f"><h4>Quick links</h4><a href="#top">Home</a><a href="#services">Services</a><a href="#gift">Gift vouchers</a><a href="#policy">Policy &amp; FAQ</a><a href="#visit">Hours &amp; directions</a><a href="tel:0738921200">Contact</a><a href="https://wa.me/61432043598" target="_blank" rel="noopener">Contact on WhatsApp</a></div>
 </div>
 <div class="copy"><span>&copy; 2026 Divine Nails &amp; Lashes. All rights reserved.</span><span><a href="https://www.instagram.com/divinenailss68" target="_blank" rel="noopener">Instagram</a> · <a href="https://wa.me/61432043598" target="_blank" rel="noopener">WhatsApp</a></span></div>
 </footer>
