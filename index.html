@@ -95,24 +95,73 @@ details.group .rows{display:flex;flex-direction:column;gap:20px;padding-top:20px
 @media(max-width:560px){.map{height:280px}}
 .about{padding:104px 24px;border-top:1px solid #e3d3ca;text-align:center}.about .in{max-width:720px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:28px}.about p{margin:0;font-size:17px;line-height:1.85;color:#5a4a4c;max-width:600px}
 .stats{display:flex;flex-wrap:wrap;justify-content:center;gap:32px 64px;margin-top:16px;padding-top:40px;border-top:1px solid #e3d3ca;width:100%}.stat{display:flex;flex-direction:column;align-items:center;gap:6px}.stat b{font-family:'Cormorant Garamond',Georgia,serif;font-size:56px;font-weight:400;font-style:italic;color:#5e1a25;line-height:1}.stat span{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#7a6266}
+
+.special.dx0{}
+details.dx{margin-top:12px;border-top:1px solid #dcc8bd;padding-top:14px}
+details.dx>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:500;color:#5e1a25;padding:10px 0;position:relative}
+details.dx>summary::-webkit-details-marker{display:none}
+details.dx>summary:before{content:"\2726";font-size:14px;animation:dxtw 2.6s ease-in-out infinite}
+details.dx>summary:after{content:"";width:8px;height:8px;border-right:1.5px solid #5e1a25;border-bottom:1.5px solid #5e1a25;transform:rotate(45deg) translateY(-2px);transition:transform .25s}
+details.dx[open]>summary:after{transform:rotate(-135deg) translateY(-2px)}
+@keyframes dxtw{0%,100%{transform:scale(1);opacity:.7}50%{transform:scale(1.35);opacity:1}}
+.dxbody{display:flex;flex-direction:column;align-items:center;gap:22px;padding-top:14px;animation:dxin .5s ease both}
+@keyframes dxin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.dxchips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.dxchips button{font:inherit;font-size:13px;letter-spacing:.3px;padding:8px 14px;border-radius:999px;border:1px solid var(--c);background:transparent;color:#3a2a2c;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background .25s,color .25s,transform .2s}
+.dxchips button:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c);transition:background .25s}
+.dxchips button:hover{transform:translateY(-1px)}
+.dxchips button.on{background:var(--c);color:#fff}
+.dxchips button.on:before{background:#fff}
+.dxstage{position:relative;width:min(100%,340px);aspect-ratio:3/4;box-shadow:0 14px 34px rgba(94,26,37,.18);border-radius:6px;overflow:hidden;animation:dxfloat 6s ease-in-out infinite}
+@keyframes dxfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.dxstage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .7s ease,transform 1.1s ease}
+.dxstage img.on{opacity:1;transform:scale(1)}
+.dxsteps{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-style:italic;color:#5e1a25}
+.dxsteps span{opacity:0;animation:dxin .6s ease forwards;animation-delay:calc(.25s*var(--d) + .3s)}
+.dxsteps span+span:before{content:"\00b7";margin-right:18px;color:#b9a097}
+@media(max-width:560px){.dxchips{gap:8px}.dxchips button{font-size:12.5px;padding:7px 12px}.dxsteps{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;text-align:center;font-size:19px}.dxsteps span+span:before{display:none}}
+@media(prefers-reduced-motion:reduce){.dxstage,.dxbody,.dxsteps span,details.dx>summary:before{animation:none}.dxsteps span{opacity:1}.dxstage img{transition:none}}
+
+.pol details{border-bottom:1px solid #e3d3ca;padding-bottom:0}
+.pol details>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:2px 0 16px}
+.pol details>summary::-webkit-details-marker{display:none}
+.pol details>summary h4{margin:0}
+.pol details>summary:after{content:"";flex:none;width:9px;height:9px;border-right:1.5px solid #5e1a25;border-bottom:1.5px solid #5e1a25;transform:rotate(45deg) translateY(-2px);transition:transform .25s;margin-right:6px}
+.pol details[open]>summary:after{transform:rotate(-135deg) translateY(-2px)}
+.pol details[open]>summary{padding-bottom:6px}
+.pol details>p{padding-bottom:18px;animation:dxin .35s ease both}
+
+.notice{padding:88px 24px;border-top:1px solid #e3d3ca;background:#f1e4dc;text-align:center}
+.notice .in{max-width:560px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:22px}
+.notice h2{font-size:40px}
+.nrows{width:100%;display:flex;flex-direction:column;text-align:left}
+.nrows div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dotted #c9b3aa;font-size:16px}
+.nrows span{color:#3a2a2c}.nrows b{font-weight:500;color:#5e1a25;text-align:right}
+.nrows .cl b{letter-spacing:2px;text-transform:uppercase;font-size:13px}
+.nwish{margin:6px 0 0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:22px;color:#5e1a25}
+
+nav a.on:not(.bk){color:#5e1a25;box-shadow:inset 0 -2px 0 #5e1a25}
+main>section.pgin{animation:pgin .45s ease both}
+@keyframes pgin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(max-width:700px){nav{overflow-x:auto;justify-content:flex-start;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav a[href='#about'],nav a[href='#policy']{display:inline-block}nav{gap:0 7px;padding:0 4px 0 10px}nav a{font-size:9px;letter-spacing:.3px}nav a.bk{padding:8px 11px;letter-spacing:.8px;flex:none;margin-left:0}}
+@media(prefers-reduced-motion:reduce){main>section.pgin{animation:none}}
 </style>
 </head>
 <body id="top">
 <header>
-<div class="brand"><div class="name">DIVINE</div><div class="sub">Nails &amp; Lashes</div></div>
+<a class="brand" href="#home" style="text-decoration:none;display:block"><div class="name">DIVINE</div><div class="sub">Nails &amp; Lashes</div></a>
 </header>
 <nav>
 <a href="#services">Services</a>
 <a href="#about">About</a>
 <a href="#gift">Gift vouchers</a>
 <a href="#policy">Policy &amp; FAQ</a>
-<a href="#visit">Visit</a>
 <a href="tel:0738921200">Call us</a>
 <a class="bk" href="https://www.instagram.com/divinenailss68" target="_blank" rel="noopener">Book now</a>
 </nav>
 
 <main>
-<section class="hero">
+<section class="hero" data-p="home">
 <div class="in">
 <div class="eyebrow">Annerley · Brisbane</div>
 <h1>Beautiful nails and lashes, carefully done.</h1>
@@ -126,7 +175,28 @@ details.group .rows{display:flex;flex-direction:column;gap:20px;padding-top:20px
 </div>
 </section>
 
-<section class="services" id="services">
+<section class="notice" id="updates" data-p="home">
+<div class="in">
+<div class="eyebrow">Updates</div>
+<h2>Christmas trading hours</h2>
+<div class="rule"></div>
+<div class="nrows">
+<div><span>Sun 20 Dec</span><b>10am &ndash; 4pm</b></div>
+<div><span>Mon 21 Dec</span><b>9am &ndash; 7pm</b></div>
+<div><span>Tue 22 Dec</span><b>9am &ndash; 7pm</b></div>
+<div><span>Wed 23 Dec</span><b>9am &ndash; 7pm</b></div>
+<div><span>Thu 24 Dec</span><b>9am &ndash; 4pm</b></div>
+<div class="cl"><span>Fri 25 Dec</span><b>Closed</b></div>
+<div><span>Sat 26 Dec</span><b>10am &ndash; 4pm</b></div>
+<div><span>Sun 27 Dec</span><b>10am &ndash; 4pm</b></div>
+<div><span>Mon 28 &ndash; Thu 31 Dec</span><b>Open as usual</b></div>
+<div class="cl"><span>Fri 1 Jan</span><b>Closed</b></div>
+</div>
+<p class="nwish">Wishing you a merry Christmas and a happy new year. &mdash; Divine Nails Team</p>
+</div>
+</section>
+
+<section class="services" id="services" data-p="services">
 <div class="in">
 <div class="head"><div class="eyebrow">The menu</div><h2>Services</h2></div>
 <details class="group" open><summary><div><h3>Acrylic</h3><small>Strong, sculpted, made to last.</small></div></summary>
@@ -154,7 +224,24 @@ details.group .rows{display:flex;flex-direction:column;gap:20px;padding-top:20px
 <div class="row"><span>Pedicure + Manicure Normal</span></div>
 <div class="special"><div class="label"><em>Special</em></div>
 <div class="row big"><span>Deluxe Pedicure (incl. Shellac)</span></div>
-<div class="tag">Your pedicure, your way.</div></div></div></details>
+<div class="tag">Your pedicure, your way.</div>
+<details class="dx"><summary><span>Discover our 4 scents</span></summary>
+<div class="dxbody">
+<div class="dxchips" role="tablist">
+<button type="button" class="on" data-i="0" style="--c:#c9707c">Cherry Blossom</button>
+<button type="button" data-i="1" style="--c:#4f8f77">Mint &amp; Eucalyptus</button>
+<button type="button" data-i="2" style="--c:#7a9a45">Green Tea &amp; Aloe Vera</button>
+<button type="button" data-i="3" style="--c:#5a82c0">No.5</button>
+</div>
+<div class="dxstage">
+<img class="on" src="img/deluxe-cherry.jpg" alt="Deluxe Spa pedicure, Cherry Blossom scent: soft floral, romantic, delicate" loading="lazy" width="720" height="960">
+<img src="img/deluxe-mint.jpg" alt="Deluxe Spa pedicure, Mint and Eucalyptus scent: cool, crisp, refreshing" loading="lazy" width="720" height="960">
+<img src="img/deluxe-tea.jpg" alt="Deluxe Spa pedicure, Green Tea and Aloe Vera scent: calm, clean, soothing" loading="lazy" width="720" height="960">
+<img src="img/deluxe-no5.jpg" alt="Deluxe Spa pedicure, No.5 scent: fresh floral, light, uplifting" loading="lazy" width="720" height="960">
+</div>
+<div class="dxsteps"><span style="--d:0">Bubble Salt</span><span style="--d:1">Sugar Scrub</span><span style="--d:2">Cream Mask</span><span style="--d:3">Massage Lotion</span></div>
+</div></details>
+</div></div></details>
 <details class="group"><summary><div><h3>Polish</h3><small>A quick, fresh finish.</small></div></summary>
 <div class="rows">
 <div class="row"><span>Regular Polish</span></div>
@@ -164,7 +251,7 @@ details.group .rows{display:flex;flex-direction:column;gap:20px;padding-top:20px
 </div>
 </section>
 
-<section class="about" id="about">
+<section class="about" id="about" data-p="about">
 <div class="in">
 <div class="eyebrow">Our story</div>
 <h2>About Divine</h2>
@@ -178,7 +265,7 @@ details.group .rows{display:flex;flex-direction:column;gap:20px;padding-top:20px
 </div>
 </section>
 
-<section class="gift" id="gift">
+<section class="gift" id="gift" data-p="gift">
 <h2>Gift vouchers</h2>
 <p>Give the gift of a little pampering. Choose any amount. Message us on Instagram and we will arrange it for you.</p>
 <div class="btns">
@@ -186,62 +273,38 @@ details.group .rows{display:flex;flex-direction:column;gap:20px;padding-top:20px
 </div>
 </section>
 
-<section class="policy" id="policy">
+<section class="policy" id="policy" data-p="policy">
 <div class="in">
 <div class="head"><h2>Policy &amp; FAQ</h2><div class="rule"></div></div>
 <div>
 <h3>Salon policy</h3>
 <div class="pol">
-<div><h4>Booking</h4><p>Message us on Instagram or call. Walk-ins welcome when we have space. Booking for more than 2 people, or can't find a free time? Please call (07) 3892 1200 and we will check availability for you.</p></div>
-<div><h4>Cancellations</h4><p>Please let us know as early as you can if you need to move or cancel.</p></div>
-<div><h4>Late arrival</h4><p>Over 15 minutes late, we may need to shorten your service or reschedule.</p></div>
-<div><h4>Happy with your nails?</h4><p>Tell us within 48 hours and we will gladly fix it. Services are not refundable.</p></div>
-<div><h4>Health &amp; hygiene</h4><p>Tools are sterilised after every guest. Please tell us about any allergies or skin conditions first.</p></div>
+<details><summary><h4>Booking</h4></summary><p>Message us on Instagram or call. Walk-ins welcome when we have space. Booking for more than 2 people, or can't find a free time? Please call (07) 3892 1200 and we will check availability for you.</p></details>
+<details><summary><h4>Cancellations</h4></summary><p>Please let us know as early as you can if you need to move or cancel.</p></details>
+<details><summary><h4>Late arrival</h4></summary><p>Over 15 minutes late, we may need to shorten your service or reschedule.</p></details>
+<details><summary><h4>Happy with your nails?</h4></summary><p>Tell us within 48 hours and we will gladly fix it. Services are not refundable.</p></details>
+<details><summary><h4>Health &amp; hygiene</h4></summary><p>Tools are sterilised after every guest. Please tell us about any allergies or skin conditions first.</p></details>
 </div>
 </div>
 <div>
 <h3>FAQ</h3>
 <div class="pol">
-<div><h4>How do I book?</h4><p>Message us on Instagram @divinenailss68 or call (07) 3892 1200. Booking for more than 2 people, or can't find a free time? Call us and we will check availability for you.</p></div>
-<div><h4>What is BIAB?</h4><p>A strong, flexible gel layer over your natural nails. Great if your nails break or peel.</p></div>
-<div><h4>Can I bring a design photo?</h4><p>Yes. We will quote the final price before we start.</p></div>
-<div><h4>Do you sell gift vouchers?</h4><p>Yes, in any amount. Message us on Instagram to order.</p></div>
+<details><summary><h4>How do I book?</h4></summary><p>Message us on Instagram @divinenailss68 or call (07) 3892 1200. Booking for more than 2 people, or can't find a free time? Call us and we will check availability for you.</p></details>
+<details><summary><h4>What is BIAB?</h4></summary><p>A strong, flexible gel layer over your natural nails. Great if your nails break or peel.</p></details>
+<details><summary><h4>Can I bring a design photo?</h4></summary><p>Yes. We will quote the final price before we start.</p></details>
+<details><summary><h4>Do you sell gift vouchers?</h4></summary><p>Yes, in any amount. Message us on Instagram to order.</p></details>
 </div>
 </div>
 </div>
 </section>
 
-<section class="visit" id="visit">
-<div class="in">
-<div class="col">
-<h3 class="label">Visit</h3>
-<div class="addr">Unit 3, 500 Ipswich Road<br>Annerley QLD 4103</div>
-<div class="contact">
-<a href="tel:0738921200">(07) 3892 1200</a><br>
-<a href="https://www.instagram.com/divinenailss68" target="_blank" rel="noopener">@divinenailss68</a>
-</div>
-<a class="btn light" href="https://www.google.com/maps/search/?api=1&amp;query=500+Ipswich+Road+Annerley+QLD+4103" target="_blank" rel="noopener">Get directions</a>
-</div>
-<div class="col hours">
-<h3 class="label">Opening hours</h3>
-<div class="hrow"><span>Monday</span><span>9:00 am – 5:30 pm</span></div>
-<div class="hrow"><span>Tuesday</span><span>9:00 am – 5:30 pm</span></div>
-<div class="hrow"><span>Wednesday</span><span>9:00 am – 5:30 pm</span></div>
-<div class="hrow"><span>Thursday</span><span>9:00 am – 6:30 pm</span></div>
-<div class="hrow"><span>Friday</span><span>9:00 am – 5:30 pm</span></div>
-<div class="hrow"><span>Saturday</span><span>9:00 am – 5:00 pm</span></div>
-<div class="hrow"><span>Sunday</span><span>Closed</span></div>
-</div>
-<div class="map"><iframe title="Map to Divine Nails &amp; Lashes" src="https://www.google.com/maps?q=500+Ipswich+Road+Annerley+QLD+4103&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-</div>
-</section>
 </main>
 
 <footer>
 <div class="in">
 <div class="f"><div class="fn">Divine Nails &amp; Lashes</div><div>Nail care and refined salon experiences in Annerley, Brisbane.</div></div>
 <div class="f"><h4>Visit us</h4><div>Unit 3, 500 Ipswich Road<br>Annerley QLD 4103</div><div>Mon–Wed, Fri 9–5:30<br>Thu 9–6:30 · Sat 9–5 · Sun closed</div><a href="tel:0738921200">(07) 3892 1200</a></div>
-<div class="f"><h4>Quick links</h4><a href="#top">Home</a><a href="#services">Services</a><a href="#gift">Gift vouchers</a><a href="#policy">Policy &amp; FAQ</a><a href="#visit">Hours &amp; directions</a><a href="tel:0738921200">Contact</a></div>
+<div class="f"><h4>Quick links</h4><a href="#home">Home</a><a href="#services">Services</a><a href="#gift">Gift vouchers</a><a href="#policy">Policy &amp; FAQ</a><a href="tel:0738921200">Contact</a></div>
 </div>
 <div class="copy"><span>&copy; 2026 Divine Nails &amp; Lashes. All rights reserved.</span><span><a href="https://www.instagram.com/divinenailss68" target="_blank" rel="noopener">Instagram</a></span></div>
 </footer>
@@ -260,6 +323,28 @@ var seen=false;try{seen=sessionStorage.getItem("giftpop")}catch(e){}
 if(!seen){setTimeout(function(){p.classList.add("on")},2500)}
 document.getElementById("popx").onclick=c;p.onclick=function(e){if(e.target===p)c()};
 document.addEventListener("keydown",function(e){if(e.key==="Escape")c()});})();
+</script>
+<script>
+(function(){var d=document.querySelector('details.dx');if(!d)return;
+var chips=d.querySelectorAll('.dxchips button'),imgs=d.querySelectorAll('.dxstage img'),cur=0,t=null,stop=false;
+function go(i){cur=i;chips.forEach(function(b,k){b.classList.toggle('on',k===i)});imgs.forEach(function(m,k){m.classList.toggle('on',k===i)})}
+function start(){if(t||stop||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;t=setInterval(function(){go((cur+1)%imgs.length)},3600)}
+function halt(){clearInterval(t);t=null}
+chips.forEach(function(b){b.addEventListener('click',function(){stop=true;halt();go(+b.dataset.i)})});
+d.addEventListener('toggle',function(){d.open?start():halt()});
+})();
+</script>
+<script>
+(function(){var secs=[].slice.call(document.querySelectorAll('main>section[data-p]')),links=[].slice.call(document.querySelectorAll('nav a[href^="#"]'));
+var valid={home:1,services:1,about:1,gift:1,policy:1};
+function pageOf(h){h=(h||'').replace('#','');if(h==='updates'||h==='top'||h==='')return 'home';return valid[h]?h:'home'}
+function show(p,scroll){secs.forEach(function(x){var on=x.dataset.p===p;x.style.display=on?'':'none';x.classList.remove('pgin');if(on){void x.offsetWidth;x.classList.add('pgin')}});
+links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+p)});
+if(scroll)window.scrollTo({top:0,behavior:'auto'});document.title=document.title}
+function go(scrollTop){show(pageOf(location.hash),scrollTop);}
+window.addEventListener('hashchange',function(){go(true)});
+go(false);
+})();
 </script>
 </body>
 </html>
